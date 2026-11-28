@@ -71,7 +71,7 @@ See CHANGELOG.md's 2026-11-10 entry for full detail.
 - The worker's claim loop holds a row lock for the full duration of the Telegram API call (a deliberate simplicity trade-off, documented in `app/claim.py`) — fine at this scale, but worth revisiting if job volume or `httpx` latency ever grows enough to make that lock duration matter for throughput.
 
 ## Known gaps to flag honestly, not paper over
-- Rate limiting is in-process only (documented in `app/core/rate_limit.py` and CLAUDE.md) — fine for one API replica, not for a multi-replica deployment.
+- Rate limiting is in-process only (documented in `app/core/rate_limit.py` and DEVELOPMENT.md) — fine for one API replica, not for a multi-replica deployment.
 - The Telegram bot and the worker's notification delivery have still never been run against real Telegram servers — a real `BOT_TOKEN` now exists (see Phase 4.5), but it hasn't been exercised yet; both remain implemented and tested only against fakes/mocks until the VPS go-live happens.
 - `docker compose up` (local profiles) has now actually been run and verified on a real machine (see Phase 4.5/CHANGELOG) — the previously-flagged "never run" gap is closed for local dev. The `prod`/Caddy profile, specifically, has NOT yet been run against a real VPS — don't mark deployment done until that happens.
 - `apps/worker`'s schema is a hand-kept mirror of `apps/api`'s, not a shared import — proven to match today by a real cross-service smoke test, but with no automated guard against future drift (see "Worth doing" above).

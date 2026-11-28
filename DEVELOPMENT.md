@@ -1,12 +1,12 @@
-# CLAUDE.md — BookFlow Project Instructions
+# DEVELOPMENT.md — BookFlow Project Instructions
 
-This file is the permanent reference for any Claude session (or human) resuming work on BookFlow. Read this, PROGRESS.md, ROADMAP.md, and NEXT_STEPS.md before touching code.
+This file is the permanent reference for any developer resuming work on BookFlow. Read this, PROGRESS.md, ROADMAP.md, and NEXT_STEPS.md before touching code.
 
 ## What BookFlow Is
 
 A premium Telegram-first appointment-booking platform. Customers book through a Telegram Mini App; business owners manage everything through a web admin dashboard. Multi-tenant: many independent businesses on one platform. Portfolio-quality, with a path to becoming a real SaaS product.
 
-Reference spec: `docs/ORIGINAL_SPEC.md` (the full original brief, kept verbatim for traceability). This CLAUDE.md is the authoritative day-to-day guide; where they conflict, decisions recorded here win because they reflect what was actually built and why.
+Reference spec: `docs/ORIGINAL_SPEC.md` (the full original brief, kept verbatim for traceability). This DEVELOPMENT.md is the authoritative day-to-day guide; where they conflict, decisions recorded here win because they reflect what was actually built and why.
 
 ## Repository Layout
 

@@ -4,7 +4,7 @@ Polls `notification_jobs` (written by `apps/api`'s booking-lifecycle hooks —
 see `apps/api/app/services/notifications.py`) and sends each one over
 Telegram's raw Bot API. No in-memory scheduler: a reminder is just a row
 with a future `scheduled_for`, picked up by the same ordinary poll loop as
-everything else — see repo root `CLAUDE.md`.
+everything else — see repo root `DEVELOPMENT.md`.
 
 A separate deployable service (own `pyproject.toml`/`Dockerfile`, built from
 its own directory, same pattern as `apps/bot`). It does **not** import

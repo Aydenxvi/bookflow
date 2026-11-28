@@ -4,7 +4,7 @@
 
 A Telegram-first appointment-booking platform. Customers book services through a Telegram Mini App (or a browser demo mode); business owners manage services, staff, schedules and appointments through a web admin dashboard.
 
-> Status: Phases 1–4 of 5 done — foundation, a working booking MVP, a full admin dashboard, and automation (Telegram notifications, a reminder worker, status history, analytics). Phase 5 (multi-business onboarding, i18n, deployment polish) not started. See `PROGRESS.md`, `ROADMAP.md`, `NEXT_STEPS.md` for exact status, and `CLAUDE.md` for architecture and how to resume work on this project.
+> Status: Phases 1–4 of 5 done — foundation, a working booking MVP, a full admin dashboard, and automation (Telegram notifications, a reminder worker, status history, analytics). Phase 5 (multi-business onboarding, i18n, deployment polish) not started. See `PROGRESS.md`, `ROADMAP.md`, `NEXT_STEPS.md` for exact status, and `DEVELOPMENT.md` for architecture and how to resume work on this project.
 
 ## Stack
 

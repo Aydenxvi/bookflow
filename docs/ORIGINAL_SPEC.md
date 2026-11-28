@@ -1,6 +1,6 @@
 # Original Project Specification (verbatim)
 
-This is the exact original brief the project was commissioned from, kept for traceability per its own "persistent progress system" requirement (section 24: a future session should never need to ask for the spec to be resent). `CLAUDE.md` records what was actually decided and built; where the two disagree, `CLAUDE.md` reflects reality, and deviations are logged in `CHANGELOG.md`.
+This is the original brief, adapted for the repository documentation the project was commissioned from, kept for traceability per its own "persistent progress system" requirement (section 24: a future session should never need to ask for the spec to be resent). `DEVELOPMENT.md` records what was actually decided and built; where the two disagree, `DEVELOPMENT.md` reflects reality, and deviations are logged in `CHANGELOG.md`.
 
 ---
 
@@ -1038,13 +1038,13 @@ Do not fabricate successful external integrations.
 
 # 24. MANDATORY PERSISTENT PROGRESS SYSTEM
 
-This project may exceed one Claude Code session or one usage-limit window.
+Development may span multiple sessions.
 
 You MUST maintain persistent project documentation so work can continue after interruption.
 
 Create:
 
-**CLAUDE.md**
+**DEVELOPMENT.md**
 Permanent project instructions, conventions, architectural decisions, and recovery rules.
 
 **PROGRESS.md**
@@ -1082,13 +1082,13 @@ Do not wait until the entire phase ends before creating checkpoints.
 
 # 25. SESSION RECOVERY AFTER USAGE LIMITS
 
-Claude Code may be interrupted by usage limits, context limits, or unexpected failures.
+Development sessions may be interrupted.
 
 The project must be designed for reliable continuation.
 
 At the beginning of every resumed session:
 
-1. Read CLAUDE.md.
+1. Read DEVELOPMENT.md.
 2. Read PROGRESS.md.
 3. Read ROADMAP.md.
 4. Read NEXT_STEPS.md.
@@ -1105,7 +1105,7 @@ Never rewrite already completed modules without justification.
 
 Never ask the user to resend the full specification when it is already available in project files.
 
-Maintain sufficient information so a fresh Claude Code session can understand the project.
+Maintain sufficient information so a new developer can understand the project.
 
 If the platform supports automatic continuation, use only officially supported mechanisms.
 
